@@ -2,7 +2,7 @@ NOTE: For access to the experimental data itself, please contact Jang Wook Choi 
 
 The code in this repository shows codes used for paper 'Extended active learning-guided design of multi-component electrolyte with opposing co-solvent properties' by S. H. Jeong, J. Lee, J. Byun et al. You can also find more details about the data.
 
-# AZIB BO Framework
+# Extended Active Learning Framework
 
 Extended Active Learning-guided framework for aqueous zinc-ion battery (AZIB) co-solvent screening, as described in:
 
