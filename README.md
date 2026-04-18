@@ -20,7 +20,6 @@ The repository contains two independent tools:
 ## File structure
 
 ```
-azib_bo/
 ├── __init__.py        # package public API
 ├── clustering.py      # K-means clustering + CLI
 ├── bo_engine.py       # BO core loop
