@@ -4,7 +4,7 @@ The code in this repository shows codes used for paper 'Extended active learning
 
 # AZIB BO Framework
 
-Bayesian Optimisation framework for aqueous zinc-ion battery (AZIB) co-solvent screening, as described in:
+Extended Active Learning-guided framework for aqueous zinc-ion battery (AZIB) co-solvent screening, as described in:
 
 > **"Extended active learning-guided design of multi-component electrolyte with opposing co-solvent properties"**
 
